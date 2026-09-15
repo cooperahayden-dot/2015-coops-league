@@ -1,0 +1,2653 @@
+{
+  "conferences": [
+    {
+      "name": "Atlantic Coast Conference",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 88.0,
+      "tier": "Power",
+      "teams": [
+        {
+          "name": "Boston College",
+          "mascot": "Eagles",
+          "primary": "134,34,50",
+          "secondary": "182,133,0",
+          "tertiary": "255,255,255",
+          "prestige": 74.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "BC",
+          "region": "Northeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/103.png"
+        },
+        {
+          "name": "Clemson",
+          "mascot": "Tigers",
+          "primary": "245,102,0",
+          "secondary": "82,45,128",
+          "tertiary": "255,255,255",
+          "prestige": 96.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "CLEM",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png"
+        },
+        {
+          "name": "Florida State",
+          "mascot": "Seminoles",
+          "primary": "120,47,64",
+          "secondary": "206,184,136",
+          "tertiary": "255,255,255",
+          "prestige": 91.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "FSU",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png"
+        },
+        {
+          "name": "Louisville",
+          "mascot": "Cardinals",
+          "primary": "173,0,0",
+          "secondary": "0,0,0",
+          "tertiary": "255,255,255",
+          "prestige": 84.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-4",
+          "abbreviation": "LOU",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png"
+        },
+        {
+          "name": "NC State",
+          "mascot": "Wolfpack",
+          "primary": "204,0,0",
+          "secondary": "0,0,0",
+          "tertiary": "255,255,255",
+          "prestige": 72.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "NCST",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png"
+        },
+        {
+          "name": "Syracuse",
+          "mascot": "Orange",
+          "primary": "212,69,0",
+          "secondary": "0,44,119",
+          "tertiary": "255,255,255",
+          "prestige": 63.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-4",
+          "abbreviation": "SYR",
+          "region": "Northeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png"
+        },
+        {
+          "name": "Wake Forest",
+          "mascot": "Demon Deacons",
+          "primary": "158,126,56",
+          "secondary": "0,0,0",
+          "tertiary": "255,255,255",
+          "prestige": 60.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "WAKE",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png"
+        },
+        {
+          "name": "Duke",
+          "mascot": "Blue Devils",
+          "primary": "0,26,87",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 78.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "DUKE",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png"
+        },
+        {
+          "name": "Georgia Tech",
+          "mascot": "Yellow Jackets",
+          "primary": "0,48,87",
+          "secondary": "179,163,105",
+          "tertiary": "255,255,255",
+          "prestige": 79.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "GT",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png"
+        },
+        {
+          "name": "Miami",
+          "mascot": "Hurricanes",
+          "primary": "244,115,33",
+          "secondary": "0,80,48",
+          "tertiary": "255,255,255",
+          "prestige": 80.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "MIA",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png"
+        },
+        {
+          "name": "North Carolina",
+          "mascot": "Tar Heels",
+          "primary": "123,175,212",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 81.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "UNC",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png"
+        },
+        {
+          "name": "Pittsburgh",
+          "mascot": "Panthers",
+          "primary": "0,53,148",
+          "secondary": "255,184,28",
+          "tertiary": "255,255,255",
+          "prestige": 75.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "PITT",
+          "region": "Northeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png"
+        },
+        {
+          "name": "Virginia",
+          "mascot": "Cavaliers",
+          "primary": "35,45,75",
+          "secondary": "229,114,0",
+          "tertiary": "255,255,255",
+          "prestige": 62.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "UVA",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png"
+        },
+        {
+          "name": "Virginia Tech",
+          "mascot": "Hokies",
+          "primary": "99,0,49",
+          "secondary": "207,68,32",
+          "tertiary": "255,255,255",
+          "prestige": 82.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "VT",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png"
+        }
+      ],
+      "protectedPairs": [
+        {
+          "teamA": "Florida State",
+          "teamB": "Miami",
+          "mutual": true
+        },
+        {
+          "teamA": "Virginia",
+          "teamB": "Virginia Tech",
+          "mutual": true
+        },
+        {
+          "teamA": "NC State",
+          "teamB": "North Carolina",
+          "mutual": true
+        },
+        {
+          "teamA": "Duke",
+          "teamB": "North Carolina",
+          "mutual": true
+        },
+        {
+          "teamA": "Georgia Tech",
+          "teamB": "Clemson",
+          "mutual": true
+        },
+        {
+          "teamA": "Boston College",
+          "teamB": "Syracuse",
+          "mutual": true
+        }
+      ],
+      "conferenceLogoURL": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/atlantic_coast.png"
+    },
+    {
+      "name": "Big Ten Conference",
+      "requiredConferenceGames": 9,
+      "conferencePrestige": 92.0,
+      "tier": "Power",
+      "teams": [
+        {
+          "name": "Indiana",
+          "mascot": "Hoosiers",
+          "primary": "153,0,0",
+          "secondary": "238,237,235",
+          "tertiary": "0,0,0",
+          "prestige": 64.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "IND",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png"
+        },
+        {
+          "name": "Maryland",
+          "mascot": "Terrapins",
+          "primary": "226,24,51",
+          "secondary": "255,208,0",
+          "tertiary": "0,0,0",
+          "prestige": 66.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "MD",
+          "region": "Northeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png"
+        },
+        {
+          "name": "Michigan",
+          "mascot": "Wolverines",
+          "primary": "0,39,76",
+          "secondary": "255,203,5",
+          "tertiary": "255,255,255",
+          "prestige": 89.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "MICH",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png"
+        },
+        {
+          "name": "Michigan State",
+          "mascot": "Spartans",
+          "primary": "24,69,59",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 93.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "MSU",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png"
+        },
+        {
+          "name": "Ohio State",
+          "mascot": "Buckeyes",
+          "primary": "187,0,0",
+          "secondary": "102,102,102",
+          "tertiary": "255,255,255",
+          "prestige": 97.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "OSU",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png"
+        },
+        {
+          "name": "Penn State",
+          "mascot": "Nittany Lions",
+          "primary": "4,30,66",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 79.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "PSU",
+          "region": "Northeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png"
+        },
+        {
+          "name": "Rutgers",
+          "mascot": "Scarlet Knights",
+          "primary": "204,0,51",
+          "secondary": "0,0,0",
+          "tertiary": "255,255,255",
+          "prestige": 60.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "RUTG",
+          "region": "Northeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png"
+        },
+        {
+          "name": "Illinois",
+          "mascot": "Fighting Illini",
+          "primary": "232,74,39",
+          "secondary": "19,41,75",
+          "tertiary": "255,255,255",
+          "prestige": 62.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "ILL",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png"
+        },
+        {
+          "name": "Iowa",
+          "mascot": "Hawkeyes",
+          "primary": "0,0,0",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 88.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "IOWA",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png"
+        },
+        {
+          "name": "Minnesota",
+          "mascot": "Golden Gophers",
+          "primary": "122,0,25",
+          "secondary": "255,204,51",
+          "tertiary": "255,255,255",
+          "prestige": 74.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "MINN",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png"
+        },
+        {
+          "name": "Nebraska",
+          "mascot": "Cornhuskers",
+          "primary": "230,0,45",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 76.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "NEB",
+          "region": "Plains",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png"
+        },
+        {
+          "name": "Northwestern",
+          "mascot": "Wildcats",
+          "primary": "78,42,132",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 81.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "NW",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png"
+        },
+        {
+          "name": "Purdue",
+          "mascot": "Boilermakers",
+          "primary": "0,0,0",
+          "secondary": "207,185,145",
+          "tertiary": "255,255,255",
+          "prestige": 58.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "PUR",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png"
+        },
+        {
+          "name": "Wisconsin",
+          "mascot": "Badgers",
+          "primary": "197,5,12",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 85.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "WISC",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png"
+        }
+      ],
+      "protectedPairs": [
+        {
+          "teamA": "Michigan",
+          "teamB": "Ohio State",
+          "mutual": true
+        },
+        {
+          "teamA": "Michigan",
+          "teamB": "Michigan State",
+          "mutual": true
+        },
+        {
+          "teamA": "Minnesota",
+          "teamB": "Wisconsin",
+          "mutual": true
+        },
+        {
+          "teamA": "Illinois",
+          "teamB": "Northwestern",
+          "mutual": true
+        },
+        {
+          "teamA": "Indiana",
+          "teamB": "Purdue",
+          "mutual": true
+        },
+        {
+          "teamA": "Iowa",
+          "teamB": "Nebraska",
+          "mutual": true
+        }
+      ],
+      "conferenceLogoURL": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/big_ten.png"
+    },
+    {
+      "name": "Big 12 Conference",
+      "requiredConferenceGames": 9,
+      "conferencePrestige": 86.0,
+      "tier": "Power",
+      "teams": [
+        {
+          "name": "Baylor",
+          "mascot": "Bears",
+          "primary": "21,71,52",
+          "secondary": "255,184,28",
+          "tertiary": "255,255,255",
+          "prestige": 90.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "BAY",
+          "region": "Southwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png"
+        },
+        {
+          "name": "Iowa State",
+          "mascot": "Cyclones",
+          "primary": "200,16,46",
+          "secondary": "241,190,72",
+          "tertiary": "255,255,255",
+          "prestige": 58.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "ISU",
+          "region": "Plains",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png"
+        },
+        {
+          "name": "Kansas",
+          "mascot": "Jayhawks",
+          "primary": "0,81,186",
+          "secondary": "232,0,13",
+          "tertiary": "255,255,255",
+          "prestige": 52.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "KU",
+          "region": "Plains",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png"
+        },
+        {
+          "name": "Kansas State",
+          "mascot": "Wildcats",
+          "primary": "81,40,136",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 75.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "KSU",
+          "region": "Plains",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png"
+        },
+        {
+          "name": "Oklahoma",
+          "mascot": "Sooners",
+          "primary": "132,22,23",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 92.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-4",
+          "abbreviation": "OU",
+          "region": "Southwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png"
+        },
+        {
+          "name": "Oklahoma State",
+          "mascot": "Cowboys",
+          "primary": "255,115,0",
+          "secondary": "0,0,0",
+          "tertiary": "255,255,255",
+          "prestige": 86.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "OKST",
+          "region": "Southwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png"
+        },
+        {
+          "name": "TCU",
+          "mascot": "Horned Frogs",
+          "primary": "77,25,121",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 91.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "TCU",
+          "region": "Southwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png"
+        },
+        {
+          "name": "Texas",
+          "mascot": "Longhorns",
+          "primary": "191,87,0",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 68.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "TEX",
+          "region": "Southwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png"
+        },
+        {
+          "name": "Texas Tech",
+          "mascot": "Red Raiders",
+          "primary": "204,0,0",
+          "secondary": "0,0,0",
+          "tertiary": "255,255,255",
+          "prestige": 66.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "TTU",
+          "region": "Southwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png"
+        },
+        {
+          "name": "West Virginia",
+          "mascot": "Mountaineers",
+          "primary": "0,40,85",
+          "secondary": "234,170,0",
+          "tertiary": "255,255,255",
+          "prestige": 73.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "WVU",
+          "region": "Northeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png"
+        }
+      ],
+      "protectedPairs": [
+        {
+          "teamA": "Oklahoma",
+          "teamB": "Oklahoma State",
+          "mutual": true
+        },
+        {
+          "teamA": "Texas",
+          "teamB": "Oklahoma",
+          "mutual": true
+        },
+        {
+          "teamA": "Kansas",
+          "teamB": "Kansas State",
+          "mutual": true
+        },
+        {
+          "teamA": "Baylor",
+          "teamB": "TCU",
+          "mutual": true
+        }
+      ],
+      "conferenceLogoURL": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/big_12.png"
+    },
+    {
+      "name": "Pac-12 Conference",
+      "requiredConferenceGames": 9,
+      "conferencePrestige": 90.0,
+      "tier": "Power",
+      "teams": [
+        {
+          "name": "California",
+          "mascot": "Golden Bears",
+          "primary": "0,50,98",
+          "secondary": "253,181,21",
+          "tertiary": "255,255,255",
+          "prestige": 67.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-3",
+          "abbreviation": "CAL",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png"
+        },
+        {
+          "name": "Oregon",
+          "mascot": "Ducks",
+          "primary": "21,71,52",
+          "secondary": "254,225,35",
+          "tertiary": "255,255,255",
+          "prestige": 88.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-4",
+          "abbreviation": "ORE",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png"
+        },
+        {
+          "name": "Oregon State",
+          "mascot": "Beavers",
+          "primary": "220,68,5",
+          "secondary": "0,0,0",
+          "tertiary": "255,255,255",
+          "prestige": 61.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "ORST",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png"
+        },
+        {
+          "name": "Stanford",
+          "mascot": "Cardinal",
+          "primary": "140,21,21",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 92.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "STAN",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png"
+        },
+        {
+          "name": "Washington",
+          "mascot": "Huskies",
+          "primary": "75,46,131",
+          "secondary": "255,198,39",
+          "tertiary": "255,255,255",
+          "prestige": 78.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "WASH",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png"
+        },
+        {
+          "name": "Washington State",
+          "mascot": "Cougars",
+          "primary": "152,30,50",
+          "secondary": "128,128,128",
+          "tertiary": "255,255,255",
+          "prestige": 68.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "WSU",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png"
+        },
+        {
+          "name": "Arizona",
+          "mascot": "Wildcats",
+          "primary": "171,5,32",
+          "secondary": "12,35,75",
+          "tertiary": "255,255,255",
+          "prestige": 80.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "ARIZ",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png"
+        },
+        {
+          "name": "Arizona State",
+          "mascot": "Sun Devils",
+          "primary": "140,29,64",
+          "secondary": "255,198,39",
+          "tertiary": "0,0,0",
+          "prestige": 79.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "ASU",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png"
+        },
+        {
+          "name": "Colorado",
+          "mascot": "Buffaloes",
+          "primary": "0,0,0",
+          "secondary": "207,184,124",
+          "tertiary": "255,255,255",
+          "prestige": 56.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "COLO",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/38.png"
+        },
+        {
+          "name": "UCLA",
+          "mascot": "Bruins",
+          "primary": "45,104,196",
+          "secondary": "255,209,0",
+          "tertiary": "255,255,255",
+          "prestige": 82.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "UCLA",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png"
+        },
+        {
+          "name": "USC",
+          "mascot": "Trojans",
+          "primary": "153,0,0",
+          "secondary": "255,199,44",
+          "tertiary": "255,255,255",
+          "prestige": 87.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "USC",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png"
+        },
+        {
+          "name": "Utah",
+          "mascot": "Utes",
+          "primary": "204,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 85.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "UTAH",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png"
+        }
+      ],
+      "protectedPairs": [
+        {
+          "teamA": "USC",
+          "teamB": "UCLA",
+          "mutual": true
+        },
+        {
+          "teamA": "California",
+          "teamB": "Stanford",
+          "mutual": true
+        },
+        {
+          "teamA": "Oregon",
+          "teamB": "Oregon State",
+          "mutual": true
+        },
+        {
+          "teamA": "Washington",
+          "teamB": "Washington State",
+          "mutual": true
+        },
+        {
+          "teamA": "Arizona",
+          "teamB": "Arizona State",
+          "mutual": true
+        }
+      ],
+      "conferenceLogoURL": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/pac_12.png"
+    },
+    {
+      "name": "Southeastern Conference",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 95.0,
+      "tier": "Power",
+      "teams": [
+        {
+          "name": "Florida",
+          "mascot": "Gators",
+          "primary": "0,33,165",
+          "secondary": "250,70,22",
+          "tertiary": "255,255,255",
+          "prestige": 80.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "FLA",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png"
+        },
+        {
+          "name": "Georgia",
+          "mascot": "Bulldogs",
+          "primary": "186,12,47",
+          "secondary": "0,0,0",
+          "tertiary": "255,255,255",
+          "prestige": 86.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "UGA",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png"
+        },
+        {
+          "name": "Kentucky",
+          "mascot": "Wildcats",
+          "primary": "0,51,160",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 58.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "UK",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png"
+        },
+        {
+          "name": "Missouri",
+          "mascot": "Tigers",
+          "primary": "0,0,0",
+          "secondary": "241,184,45",
+          "tertiary": "255,255,255",
+          "prestige": 68.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "MIZ",
+          "region": "Plains",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png"
+        },
+        {
+          "name": "South Carolina",
+          "mascot": "Gamecocks",
+          "primary": "115,0,10",
+          "secondary": "0,0,0",
+          "tertiary": "255,255,255",
+          "prestige": 72.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "SC",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png"
+        },
+        {
+          "name": "Tennessee",
+          "mascot": "Volunteers",
+          "primary": "255,130,0",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 79.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "TENN",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png"
+        },
+        {
+          "name": "Vanderbilt",
+          "mascot": "Commodores",
+          "primary": "0,0,0",
+          "secondary": "134,109,75",
+          "tertiary": "255,255,255",
+          "prestige": 55.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "VAN",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png"
+        },
+        {
+          "name": "Alabama",
+          "mascot": "Crimson Tide",
+          "primary": "158,27,50",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 99.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "ALA",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png"
+        },
+        {
+          "name": "Arkansas",
+          "mascot": "Razorbacks",
+          "primary": "157,34,53",
+          "secondary": "0,0,0",
+          "tertiary": "255,255,255",
+          "prestige": 77.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "ARK",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png"
+        },
+        {
+          "name": "Auburn",
+          "mascot": "Tigers",
+          "primary": "12,35,64",
+          "secondary": "232,119,34",
+          "tertiary": "255,255,255",
+          "prestige": 83.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "AUB",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png"
+        },
+        {
+          "name": "LSU",
+          "mascot": "Tigers",
+          "primary": "70,29,124",
+          "secondary": "253,208,35",
+          "tertiary": "255,255,255",
+          "prestige": 94.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "LSU",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png"
+        },
+        {
+          "name": "Mississippi State",
+          "mascot": "Bulldogs",
+          "primary": "102,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 84.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "MSST",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png"
+        },
+        {
+          "name": "Ole Miss",
+          "mascot": "Rebels",
+          "primary": "206,17,38",
+          "secondary": "20,33,61",
+          "tertiary": "255,255,255",
+          "prestige": 87.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "MISS",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png"
+        },
+        {
+          "name": "Texas A&M",
+          "mascot": "Aggies",
+          "primary": "80,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 81.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-4",
+          "abbreviation": "TAMU",
+          "region": "Southwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png"
+        }
+      ],
+      "protectedPairs": [
+        {
+          "teamA": "Alabama",
+          "teamB": "Auburn",
+          "mutual": true
+        },
+        {
+          "teamA": "Alabama",
+          "teamB": "Tennessee",
+          "mutual": true
+        },
+        {
+          "teamA": "Auburn",
+          "teamB": "Georgia",
+          "mutual": true
+        },
+        {
+          "teamA": "LSU",
+          "teamB": "Florida",
+          "mutual": true
+        },
+        {
+          "teamA": "Georgia",
+          "teamB": "Florida",
+          "mutual": true
+        }
+      ],
+      "conferenceLogoURL": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/southeastern.png"
+    },
+    {
+      "name": "American Athletic Conference",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 75.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "UCF",
+          "mascot": "Knights",
+          "primary": "0,0,0",
+          "secondary": "186,155,55",
+          "tertiary": "255,255,255",
+          "prestige": 63.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "UCF",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png"
+        },
+        {
+          "name": "Cincinnati",
+          "mascot": "Bearcats",
+          "primary": "224,1,34",
+          "secondary": "0,0,0",
+          "tertiary": "255,255,255",
+          "prestige": 69.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "CIN",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png"
+        },
+        {
+          "name": "Connecticut",
+          "mascot": "Huskies",
+          "primary": "0,14,47",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 50.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "CONN",
+          "region": "Northeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png"
+        },
+        {
+          "name": "East Carolina",
+          "mascot": "Pirates",
+          "primary": "89,42,138",
+          "secondary": "253,200,47",
+          "tertiary": "255,255,255",
+          "prestige": 68.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "ECU",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png"
+        },
+        {
+          "name": "South Florida",
+          "mascot": "Bulls",
+          "primary": "0,103,71",
+          "secondary": "207,196,147",
+          "tertiary": "0,0,0",
+          "prestige": 65.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "USF",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/58.png"
+        },
+        {
+          "name": "Temple",
+          "mascot": "Owls",
+          "primary": "158,27,50",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 77.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "TEM",
+          "region": "Northeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/218.png"
+        },
+        {
+          "name": "Houston",
+          "mascot": "Cougars",
+          "primary": "200,16,46",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 86.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-4",
+          "abbreviation": "HOU",
+          "region": "Southwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png"
+        },
+        {
+          "name": "Memphis",
+          "mascot": "Tigers",
+          "primary": "0,48,135",
+          "secondary": "128,128,128",
+          "tertiary": "255,255,255",
+          "prestige": 80.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "MEM",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png"
+        },
+        {
+          "name": "Navy",
+          "mascot": "Midshipmen",
+          "primary": "0,32,91",
+          "secondary": "197,183,131",
+          "tertiary": "255,255,255",
+          "prestige": 78.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "NAVY",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png"
+        },
+        {
+          "name": "SMU",
+          "mascot": "Mustangs",
+          "primary": "200,16,46",
+          "secondary": "0,51,160",
+          "tertiary": "255,255,255",
+          "prestige": 52.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "SMU",
+          "region": "Southwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png"
+        },
+        {
+          "name": "Tulane",
+          "mascot": "Green Wave",
+          "primary": "0,103,71",
+          "secondary": "65,143,222",
+          "tertiary": "255,255,255",
+          "prestige": 54.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "TUL",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png"
+        },
+        {
+          "name": "Tulsa",
+          "mascot": "Golden Hurricane",
+          "primary": "0,39,76",
+          "secondary": "193,168,117",
+          "tertiary": "255,255,255",
+          "prestige": 66.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "TLSA",
+          "region": "Southwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png"
+        }
+      ],
+      "protectedPairs": [
+        {
+          "teamA": "UCF",
+          "teamB": "South Florida",
+          "mutual": true
+        },
+        {
+          "teamA": "Houston",
+          "teamB": "Tulsa",
+          "mutual": true
+        },
+        {
+          "teamA": "Memphis",
+          "teamB": "Navy",
+          "mutual": true
+        }
+      ],
+      "conferenceLogoURL": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/american_athletic.png"
+    },
+    {
+      "name": "Conference USA",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 66.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Florida Atlantic",
+          "mascot": "Owls",
+          "primary": "0,51,102",
+          "secondary": "204,0,0",
+          "tertiary": "255,255,255",
+          "prestige": 52.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "FAU",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png"
+        },
+        {
+          "name": "Florida International",
+          "mascot": "Panthers",
+          "primary": "8,30,63",
+          "secondary": "182,134,44",
+          "tertiary": "255,255,255",
+          "prestige": 51.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "FIU",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2229.png"
+        },
+        {
+          "name": "Marshall",
+          "mascot": "Thundering Herd",
+          "primary": "4,106,56",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 73.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-4",
+          "abbreviation": "MRSH",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png"
+        },
+        {
+          "name": "Middle Tennessee",
+          "mascot": "Blue Raiders",
+          "primary": "0,102,204",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 63.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "MTSU",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2393.png"
+        },
+        {
+          "name": "Old Dominion",
+          "mascot": "Monarchs",
+          "primary": "0,48,87",
+          "secondary": "151,153,155",
+          "tertiary": "255,255,255",
+          "prestige": 55.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "ODU",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png"
+        },
+        {
+          "name": "Western Kentucky",
+          "mascot": "Hilltoppers",
+          "primary": "200,16,46",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 71.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "WKU",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/98.png"
+        },
+        {
+          "name": "Charlotte",
+          "mascot": "49ers",
+          "primary": "4,106,56",
+          "secondary": "0,0,0",
+          "tertiary": "255,255,255",
+          "prestige": 50.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "CLT",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2429.png"
+        },
+        {
+          "name": "Louisiana Tech",
+          "mascot": "Bulldogs",
+          "primary": "0,47,135",
+          "secondary": "200,16,46",
+          "tertiary": "255,255,255",
+          "prestige": 66.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-4",
+          "abbreviation": "LT",
+          "region": "Southwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png"
+        },
+        {
+          "name": "North Texas",
+          "mascot": "Mean Green",
+          "primary": "0,133,62",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 54.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "UNT",
+          "region": "Southwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png"
+        },
+        {
+          "name": "Rice",
+          "mascot": "Owls",
+          "primary": "0,32,91",
+          "secondary": "197,199,201",
+          "tertiary": "255,255,255",
+          "prestige": 50.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "RICE",
+          "region": "Southwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/242.png"
+        },
+        {
+          "name": "Southern Miss",
+          "mascot": "Golden Eagles",
+          "primary": "0,0,0",
+          "secondary": "253,187,48",
+          "tertiary": "255,255,255",
+          "prestige": 60.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "USM",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2572.png"
+        },
+        {
+          "name": "UTEP",
+          "mascot": "Miners",
+          "primary": "4,30,66",
+          "secondary": "255,130,0",
+          "tertiary": "255,255,255",
+          "prestige": 51.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "UTEP",
+          "region": "Southwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2638.png"
+        },
+        {
+          "name": "UTSA",
+          "mascot": "Roadrunners",
+          "primary": "0,42,92",
+          "secondary": "241,90,34",
+          "tertiary": "255,255,255",
+          "prestige": 53.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "UTSA",
+          "region": "Southwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png"
+        }
+      ],
+      "protectedPairs": [
+        {
+          "teamA": "UTEP",
+          "teamB": "UTSA",
+          "mutual": true
+        },
+        {
+          "teamA": "Florida Atlantic",
+          "teamB": "Florida International",
+          "mutual": true
+        },
+        {
+          "teamA": "Louisiana Tech",
+          "teamB": "Southern Miss",
+          "mutual": true
+        }
+      ],
+      "conferenceLogoURL": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/conference_usa.png"
+    },
+    {
+      "name": "Mid-American Conference",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 64.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Akron",
+          "mascot": "Zips",
+          "primary": "0,40,94",
+          "secondary": "168,153,104",
+          "tertiary": "255,255,255",
+          "prestige": 50.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "AKR",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2006.png"
+        },
+        {
+          "name": "Bowling Green",
+          "mascot": "Falcons",
+          "primary": "79,44,29",
+          "secondary": "254,80,0",
+          "tertiary": "255,255,255",
+          "prestige": 66.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "BGSU",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/189.png"
+        },
+        {
+          "name": "Buffalo",
+          "mascot": "Bulls",
+          "primary": "0,91,187",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 58.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "BUFF",
+          "region": "Northeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png"
+        },
+        {
+          "name": "Kent State",
+          "mascot": "Golden Flashes",
+          "primary": "0,38,100",
+          "secondary": "234,171,0",
+          "tertiary": "255,255,255",
+          "prestige": 50.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "KENT",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2309.png"
+        },
+        {
+          "name": "Miami (OH)",
+          "mascot": "RedHawks",
+          "primary": "196,18,48",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 52.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "M-OH",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png"
+        },
+        {
+          "name": "Ohio",
+          "mascot": "Bobcats",
+          "primary": "0,105,62",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 62.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "OHIO",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/195.png"
+        },
+        {
+          "name": "UMass",
+          "mascot": "Minutemen",
+          "primary": "136,28,28",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 50.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "UMASS",
+          "region": "Northeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/113.png"
+        },
+        {
+          "name": "Ball State",
+          "mascot": "Cardinals",
+          "primary": "186,12,47",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 51.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "BALL",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2050.png"
+        },
+        {
+          "name": "Central Michigan",
+          "mascot": "Chippewas",
+          "primary": "106,0,50",
+          "secondary": "255,179,0",
+          "tertiary": "255,255,255",
+          "prestige": 56.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "CMU",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png"
+        },
+        {
+          "name": "Eastern Michigan",
+          "mascot": "Eagles",
+          "primary": "4,106,56",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 50.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "EMU",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2199.png"
+        },
+        {
+          "name": "Northern Illinois",
+          "mascot": "Huskies",
+          "primary": "200,16,46",
+          "secondary": "0,0,0",
+          "tertiary": "255,255,255",
+          "prestige": 72.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "NIU",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2459.png"
+        },
+        {
+          "name": "Toledo",
+          "mascot": "Rockets",
+          "primary": "0,40,107",
+          "secondary": "255,206,0",
+          "tertiary": "255,255,255",
+          "prestige": 70.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "TOL",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png"
+        },
+        {
+          "name": "Western Michigan",
+          "mascot": "Broncos",
+          "primary": "83,46,31",
+          "secondary": "255,179,0",
+          "tertiary": "255,255,255",
+          "prestige": 64.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-4",
+          "abbreviation": "WMU",
+          "region": "Midwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png"
+        }
+      ],
+      "protectedPairs": [
+        {
+          "teamA": "Ohio",
+          "teamB": "Miami (OH)",
+          "mutual": true
+        },
+        {
+          "teamA": "Toledo",
+          "teamB": "Bowling Green",
+          "mutual": true
+        },
+        {
+          "teamA": "Central Michigan",
+          "teamB": "Western Michigan",
+          "mutual": true
+        }
+      ],
+      "conferenceLogoURL": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/mid_american.png"
+    },
+    {
+      "name": "Mountain West Conference",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 70.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Air Force",
+          "mascot": "Falcons",
+          "primary": "0,48,135",
+          "secondary": "138,141,143",
+          "tertiary": "255,255,255",
+          "prestige": 63.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "AF",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png"
+        },
+        {
+          "name": "Boise State",
+          "mascot": "Broncos",
+          "primary": "0,51,160",
+          "secondary": "214,67,9",
+          "tertiary": "255,255,255",
+          "prestige": 81.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-4",
+          "abbreviation": "BSU",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png"
+        },
+        {
+          "name": "Colorado State",
+          "mascot": "Rams",
+          "primary": "30,77,43",
+          "secondary": "200,195,114",
+          "tertiary": "255,255,255",
+          "prestige": 64.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "CSU",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/36.png"
+        },
+        {
+          "name": "New Mexico",
+          "mascot": "Lobos",
+          "primary": "186,12,47",
+          "secondary": "167,168,170",
+          "tertiary": "0,0,0",
+          "prestige": 50.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-3",
+          "abbreviation": "UNM",
+          "region": "Southwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png"
+        },
+        {
+          "name": "Utah State",
+          "mascot": "Aggies",
+          "primary": "15,36,57",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 60.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "USU",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png"
+        },
+        {
+          "name": "Wyoming",
+          "mascot": "Cowboys",
+          "primary": "78,42,30",
+          "secondary": "255,196,37",
+          "tertiary": "255,255,255",
+          "prestige": 53.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "WYO",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png"
+        },
+        {
+          "name": "Fresno State",
+          "mascot": "Bulldogs",
+          "primary": "219,0,50",
+          "secondary": "0,46,109",
+          "tertiary": "255,255,255",
+          "prestige": 58.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "FRES",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png"
+        },
+        {
+          "name": "Hawaii",
+          "mascot": "Rainbow Warriors",
+          "primary": "2,71,49",
+          "secondary": "0,0,0",
+          "tertiary": "255,255,255",
+          "prestige": 50.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "HAW",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/62.png"
+        },
+        {
+          "name": "Nevada",
+          "mascot": "Wolf Pack",
+          "primary": "0,51,102",
+          "secondary": "162,170,173",
+          "tertiary": "255,255,255",
+          "prestige": 56.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-4",
+          "abbreviation": "NEV",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2440.png"
+        },
+        {
+          "name": "San Diego State",
+          "mascot": "Aztecs",
+          "primary": "200,16,46",
+          "secondary": "0,0,0",
+          "tertiary": "255,255,255",
+          "prestige": 74.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "SDSU",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png"
+        },
+        {
+          "name": "San Jose State",
+          "mascot": "Spartans",
+          "primary": "0,85,162",
+          "secondary": "229,168,35",
+          "tertiary": "255,255,255",
+          "prestige": 54.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "SJSU",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/23.png"
+        },
+        {
+          "name": "UNLV",
+          "mascot": "Rebels",
+          "primary": "206,17,38",
+          "secondary": "162,170,173",
+          "tertiary": "0,0,0",
+          "prestige": 50.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "UNLV",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png"
+        }
+      ],
+      "protectedPairs": [
+        {
+          "teamA": "Nevada",
+          "teamB": "UNLV",
+          "mutual": true
+        },
+        {
+          "teamA": "Colorado State",
+          "teamB": "Wyoming",
+          "mutual": true
+        },
+        {
+          "teamA": "Boise State",
+          "teamB": "Air Force",
+          "mutual": true
+        }
+      ],
+      "conferenceLogoURL": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/mountain_west.png"
+    },
+    {
+      "name": "Sun Belt Conference",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 62.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Appalachian State",
+          "mascot": "Mountaineers",
+          "primary": "0,0,0",
+          "secondary": "255,204,0",
+          "tertiary": "255,255,255",
+          "prestige": 68.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "APP",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png"
+        },
+        {
+          "name": "Arkansas State",
+          "mascot": "Red Wolves",
+          "primary": "204,9,47",
+          "secondary": "0,0,0",
+          "tertiary": "255,255,255",
+          "prestige": 64.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "ARST",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2032.png"
+        },
+        {
+          "name": "Georgia Southern",
+          "mascot": "Eagles",
+          "primary": "0,38,100",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 62.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "GASO",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png"
+        },
+        {
+          "name": "Georgia State",
+          "mascot": "Panthers",
+          "primary": "0,57,166",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 50.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "GSU",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2247.png"
+        },
+        {
+          "name": "Idaho",
+          "mascot": "Vandals",
+          "primary": "0,0,0",
+          "secondary": "179,163,105",
+          "tertiary": "255,255,255",
+          "prestige": 50.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "IDHO",
+          "region": "West",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png"
+        },
+        {
+          "name": "Louisiana-Lafayette",
+          "mascot": "Ragin' Cajuns",
+          "primary": "206,24,30",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 60.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "ULL",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png"
+        },
+        {
+          "name": "Louisiana-Monroe",
+          "mascot": "Warhawks",
+          "primary": "71,0,36",
+          "secondary": "200,170,118",
+          "tertiary": "255,255,255",
+          "prestige": 52.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-3",
+          "abbreviation": "ULM",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2433.png"
+        },
+        {
+          "name": "New Mexico State",
+          "mascot": "Aggies",
+          "primary": "137,7,26",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 50.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "NMSU",
+          "region": "Southwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/166.png"
+        },
+        {
+          "name": "South Alabama",
+          "mascot": "Jaguars",
+          "primary": "0,32,91",
+          "secondary": "166,25,46",
+          "tertiary": "255,255,255",
+          "prestige": 50.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "USA",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png"
+        },
+        {
+          "name": "Texas State",
+          "mascot": "Bobcats",
+          "primary": "80,18,20",
+          "secondary": "255,199,44",
+          "tertiary": "255,255,255",
+          "prestige": 50.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "TXST",
+          "region": "Southwest",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png"
+        },
+        {
+          "name": "Troy",
+          "mascot": "Trojans",
+          "primary": "166,25,46",
+          "secondary": "162,170,173",
+          "tertiary": "0,0,0",
+          "prestige": 66.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "TROY",
+          "region": "Southeast",
+          "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png"
+        }
+      ],
+      "protectedPairs": [
+        {
+          "teamA": "Troy",
+          "teamB": "South Alabama",
+          "mutual": true
+        },
+        {
+          "teamA": "Louisiana-Lafayette",
+          "teamB": "Louisiana-Monroe",
+          "mutual": true
+        },
+        {
+          "teamA": "Georgia Southern",
+          "teamB": "Georgia State",
+          "mutual": true
+        },
+        {
+          "teamA": "Arkansas State",
+          "teamB": "Idaho",
+          "mutual": true
+        }
+      ],
+      "conferenceLogoURL": "https://a.espncdn.com/i/teamlogos/ncaa_conf/500/sun_belt.png"
+    }
+  ],
+  "independents": [
+    {
+      "name": "Notre Dame",
+      "mascot": "Fighting Irish",
+      "primary": "12,35,64",
+      "secondary": "174,132,0",
+      "tertiary": "255,255,255",
+      "prestige": 89.0,
+      "offenseScheme": "pro",
+      "defenseScheme": "4-3",
+      "abbreviation": "ND",
+      "region": "Midwest",
+      "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
+      "tier": "Independent"
+    },
+    {
+      "name": "BYU",
+      "mascot": "Cougars",
+      "primary": "0,46,93",
+      "secondary": "255,255,255",
+      "tertiary": "0,0,0",
+      "prestige": 76.0,
+      "offenseScheme": "pro",
+      "defenseScheme": "3-4",
+      "abbreviation": "BYU",
+      "region": "West",
+      "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+      "tier": "Independent"
+    },
+    {
+      "name": "Army",
+      "mascot": "Black Knights",
+      "primary": "0,0,0",
+      "secondary": "212,183,133",
+      "tertiary": "169,163,157",
+      "prestige": 55.0,
+      "offenseScheme": "option",
+      "defenseScheme": "3-4",
+      "abbreviation": "ARMY",
+      "region": "Northeast",
+      "logoURL": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
+      "tier": "Independent"
+    }
+  ],
+  "bowls": [
+    {
+      "name": "Cure Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Cure+Bowl"
+    },
+    {
+      "name": "New Mexico Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=New+Mexico+Bowl"
+    },
+    {
+      "name": "New Orleans Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=New+Orleans+Bowl"
+    },
+    {
+      "name": "Camellia Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Camellia+Bowl"
+    },
+    {
+      "name": "Bahamas Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Bahamas+Bowl"
+    },
+    {
+      "name": "Boca Raton Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Boca+Raton+Bowl"
+    },
+    {
+      "name": "Miami Beach Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Miami+Beach+Bowl"
+    },
+    {
+      "name": "Las Vegas Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Las+Vegas+Bowl"
+    },
+    {
+      "name": "Poinsettia Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Poinsettia+Bowl"
+    },
+    {
+      "name": "Independence Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Independence+Bowl"
+    },
+    {
+      "name": "Pinstripe Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Pinstripe+Bowl"
+    },
+    {
+      "name": "Quick Lane Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Quick+Lane+Bowl"
+    },
+    {
+      "name": "Foster Farms Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Foster+Farms+Bowl"
+    },
+    {
+      "name": "Texas Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Texas+Bowl"
+    },
+    {
+      "name": "Music City Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Music+City+Bowl"
+    },
+    {
+      "name": "Belk Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Belk+Bowl"
+    },
+    {
+      "name": "Russell Athletic Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Russell+Athletic+Bowl"
+    },
+    {
+      "name": "Alamo Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Alamo+Bowl"
+    },
+    {
+      "name": "Holiday Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Holiday+Bowl"
+    },
+    {
+      "name": "Citrus Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Citrus+Bowl"
+    },
+    {
+      "name": "Outback Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Outback+Bowl"
+    },
+    {
+      "name": "TaxSlayer Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=TaxSlayer+Bowl"
+    },
+    {
+      "name": "Sun Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Sun+Bowl"
+    },
+    {
+      "name": "Armed Forces Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Armed+Forces+Bowl"
+    },
+    {
+      "name": "Liberty Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Liberty+Bowl"
+    },
+    {
+      "name": "Birmingham Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Birmingham+Bowl"
+    },
+    {
+      "name": "Arizona Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Arizona+Bowl"
+    },
+    {
+      "name": "Cactus Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Cactus+Bowl"
+    },
+    {
+      "name": "St. Petersburg Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=St.+Petersburg+Bowl"
+    },
+    {
+      "name": "Idaho Potato Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Idaho+Potato+Bowl"
+    },
+    {
+      "name": "Heart of Dallas Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Heart+of+Dallas+Bowl"
+    },
+    {
+      "name": "Hawaii Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Hawaii+Bowl"
+    }
+  ],
+  "ny6Bowls": [
+    {
+      "name": "Rose Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Rose+Bowl"
+    },
+    {
+      "name": "Sugar Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Sugar+Bowl"
+    },
+    {
+      "name": "Orange Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Orange+Bowl"
+    },
+    {
+      "name": "Cotton Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Cotton+Bowl"
+    },
+    {
+      "name": "Peach Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Peach+Bowl"
+    },
+    {
+      "name": "Fiesta Bowl",
+      "logoURL": "https://placehold.co/512x512/1a1a2e/ffffff.png?text=Fiesta+Bowl"
+    }
+  ],
+  "rivalries": [
+    {
+      "teamA": "Notre Dame",
+      "teamB": "USC",
+      "mutual": true
+    },
+    {
+      "teamA": "Notre Dame",
+      "teamB": "Navy",
+      "mutual": true
+    },
+    {
+      "teamA": "Notre Dame",
+      "teamB": "Stanford",
+      "mutual": true
+    },
+    {
+      "teamA": "Army",
+      "teamB": "Navy",
+      "mutual": true
+    },
+    {
+      "teamA": "Army",
+      "teamB": "Air Force",
+      "mutual": true
+    },
+    {
+      "teamA": "Navy",
+      "teamB": "Air Force",
+      "mutual": true
+    },
+    {
+      "teamA": "BYU",
+      "teamB": "Utah",
+      "mutual": true
+    },
+    {
+      "teamA": "South Carolina",
+      "teamB": "Clemson",
+      "mutual": true
+    },
+    {
+      "teamA": "Georgia",
+      "teamB": "Georgia Tech",
+      "mutual": true
+    },
+    {
+      "teamA": "Florida",
+      "teamB": "Florida State",
+      "mutual": true
+    },
+    {
+      "teamA": "Kentucky",
+      "teamB": "Louisville",
+      "mutual": true
+    },
+    {
+      "teamA": "Missouri",
+      "teamB": "Kansas",
+      "mutual": true
+    },
+    {
+      "teamA": "Miami",
+      "teamB": "Florida State",
+      "mutual": true
+    },
+    {
+      "teamA": "Texas",
+      "teamB": "Texas A&M",
+      "mutual": true
+    },
+    {
+      "teamA": "West Virginia",
+      "teamB": "Pittsburgh",
+      "mutual": true
+    },
+    {
+      "teamA": "Oklahoma",
+      "teamB": "Oklahoma State",
+      "mutual": true
+    },
+    {
+      "teamA": "Florida State",
+      "teamB": "Miami",
+      "mutual": true
+    },
+    {
+      "teamA": "Virginia",
+      "teamB": "Virginia Tech",
+      "mutual": true
+    },
+    {
+      "teamA": "NC State",
+      "teamB": "North Carolina",
+      "mutual": true
+    },
+    {
+      "teamA": "Duke",
+      "teamB": "North Carolina",
+      "mutual": true
+    },
+    {
+      "teamA": "Georgia Tech",
+      "teamB": "Clemson",
+      "mutual": true
+    },
+    {
+      "teamA": "Boston College",
+      "teamB": "Syracuse",
+      "mutual": true
+    },
+    {
+      "teamA": "Michigan",
+      "teamB": "Ohio State",
+      "mutual": true
+    },
+    {
+      "teamA": "Michigan",
+      "teamB": "Michigan State",
+      "mutual": true
+    },
+    {
+      "teamA": "Minnesota",
+      "teamB": "Wisconsin",
+      "mutual": true
+    },
+    {
+      "teamA": "Illinois",
+      "teamB": "Northwestern",
+      "mutual": true
+    },
+    {
+      "teamA": "Indiana",
+      "teamB": "Purdue",
+      "mutual": true
+    },
+    {
+      "teamA": "Iowa",
+      "teamB": "Nebraska",
+      "mutual": true
+    },
+    {
+      "teamA": "Oklahoma",
+      "teamB": "Oklahoma State",
+      "mutual": true
+    },
+    {
+      "teamA": "Texas",
+      "teamB": "Oklahoma",
+      "mutual": true
+    },
+    {
+      "teamA": "Kansas",
+      "teamB": "Kansas State",
+      "mutual": true
+    },
+    {
+      "teamA": "Baylor",
+      "teamB": "TCU",
+      "mutual": true
+    },
+    {
+      "teamA": "USC",
+      "teamB": "UCLA",
+      "mutual": true
+    },
+    {
+      "teamA": "California",
+      "teamB": "Stanford",
+      "mutual": true
+    },
+    {
+      "teamA": "Oregon",
+      "teamB": "Oregon State",
+      "mutual": true
+    },
+    {
+      "teamA": "Washington",
+      "teamB": "Washington State",
+      "mutual": true
+    },
+    {
+      "teamA": "Arizona",
+      "teamB": "Arizona State",
+      "mutual": true
+    },
+    {
+      "teamA": "Alabama",
+      "teamB": "Auburn",
+      "mutual": true
+    },
+    {
+      "teamA": "Alabama",
+      "teamB": "Tennessee",
+      "mutual": true
+    },
+    {
+      "teamA": "Auburn",
+      "teamB": "Georgia",
+      "mutual": true
+    },
+    {
+      "teamA": "LSU",
+      "teamB": "Florida",
+      "mutual": true
+    },
+    {
+      "teamA": "Georgia",
+      "teamB": "Florida",
+      "mutual": true
+    },
+    {
+      "teamA": "UCF",
+      "teamB": "South Florida",
+      "mutual": true
+    },
+    {
+      "teamA": "Houston",
+      "teamB": "Tulsa",
+      "mutual": true
+    },
+    {
+      "teamA": "Memphis",
+      "teamB": "Navy",
+      "mutual": true
+    },
+    {
+      "teamA": "UTEP",
+      "teamB": "UTSA",
+      "mutual": true
+    },
+    {
+      "teamA": "Florida Atlantic",
+      "teamB": "Florida International",
+      "mutual": true
+    },
+    {
+      "teamA": "Louisiana Tech",
+      "teamB": "Southern Miss",
+      "mutual": true
+    },
+    {
+      "teamA": "Ohio",
+      "teamB": "Miami (OH)",
+      "mutual": true
+    },
+    {
+      "teamA": "Toledo",
+      "teamB": "Bowling Green",
+      "mutual": true
+    },
+    {
+      "teamA": "Central Michigan",
+      "teamB": "Western Michigan",
+      "mutual": true
+    },
+    {
+      "teamA": "Nevada",
+      "teamB": "UNLV",
+      "mutual": true
+    },
+    {
+      "teamA": "Colorado State",
+      "teamB": "Wyoming",
+      "mutual": true
+    },
+    {
+      "teamA": "Boise State",
+      "teamB": "Air Force",
+      "mutual": true
+    },
+    {
+      "teamA": "Troy",
+      "teamB": "South Alabama",
+      "mutual": true
+    },
+    {
+      "teamA": "Louisiana-Lafayette",
+      "teamB": "Louisiana-Monroe",
+      "mutual": true
+    },
+    {
+      "teamA": "Georgia Southern",
+      "teamB": "Georgia State",
+      "mutual": true
+    },
+    {
+      "teamA": "Arkansas State",
+      "teamB": "Idaho",
+      "mutual": true
+    }
+  ],
+  "protectedPairs": [
+    {
+      "teamA": "Florida State",
+      "teamB": "Miami",
+      "mutual": true
+    },
+    {
+      "teamA": "Virginia",
+      "teamB": "Virginia Tech",
+      "mutual": true
+    },
+    {
+      "teamA": "NC State",
+      "teamB": "North Carolina",
+      "mutual": true
+    },
+    {
+      "teamA": "Duke",
+      "teamB": "North Carolina",
+      "mutual": true
+    },
+    {
+      "teamA": "Georgia Tech",
+      "teamB": "Clemson",
+      "mutual": true
+    },
+    {
+      "teamA": "Boston College",
+      "teamB": "Syracuse",
+      "mutual": true
+    },
+    {
+      "teamA": "Michigan",
+      "teamB": "Ohio State",
+      "mutual": true
+    },
+    {
+      "teamA": "Michigan",
+      "teamB": "Michigan State",
+      "mutual": true
+    },
+    {
+      "teamA": "Minnesota",
+      "teamB": "Wisconsin",
+      "mutual": true
+    },
+    {
+      "teamA": "Illinois",
+      "teamB": "Northwestern",
+      "mutual": true
+    },
+    {
+      "teamA": "Indiana",
+      "teamB": "Purdue",
+      "mutual": true
+    },
+    {
+      "teamA": "Iowa",
+      "teamB": "Nebraska",
+      "mutual": true
+    },
+    {
+      "teamA": "Oklahoma",
+      "teamB": "Oklahoma State",
+      "mutual": true
+    },
+    {
+      "teamA": "Texas",
+      "teamB": "Oklahoma",
+      "mutual": true
+    },
+    {
+      "teamA": "Kansas",
+      "teamB": "Kansas State",
+      "mutual": true
+    },
+    {
+      "teamA": "Baylor",
+      "teamB": "TCU",
+      "mutual": true
+    },
+    {
+      "teamA": "USC",
+      "teamB": "UCLA",
+      "mutual": true
+    },
+    {
+      "teamA": "California",
+      "teamB": "Stanford",
+      "mutual": true
+    },
+    {
+      "teamA": "Oregon",
+      "teamB": "Oregon State",
+      "mutual": true
+    },
+    {
+      "teamA": "Washington",
+      "teamB": "Washington State",
+      "mutual": true
+    },
+    {
+      "teamA": "Arizona",
+      "teamB": "Arizona State",
+      "mutual": true
+    },
+    {
+      "teamA": "Alabama",
+      "teamB": "Auburn",
+      "mutual": true
+    },
+    {
+      "teamA": "Alabama",
+      "teamB": "Tennessee",
+      "mutual": true
+    },
+    {
+      "teamA": "Auburn",
+      "teamB": "Georgia",
+      "mutual": true
+    },
+    {
+      "teamA": "LSU",
+      "teamB": "Florida",
+      "mutual": true
+    },
+    {
+      "teamA": "Georgia",
+      "teamB": "Florida",
+      "mutual": true
+    },
+    {
+      "teamA": "UCF",
+      "teamB": "South Florida",
+      "mutual": true
+    },
+    {
+      "teamA": "Houston",
+      "teamB": "Tulsa",
+      "mutual": true
+    },
+    {
+      "teamA": "Memphis",
+      "teamB": "Navy",
+      "mutual": true
+    },
+    {
+      "teamA": "UTEP",
+      "teamB": "UTSA",
+      "mutual": true
+    },
+    {
+      "teamA": "Florida Atlantic",
+      "teamB": "Florida International",
+      "mutual": true
+    },
+    {
+      "teamA": "Louisiana Tech",
+      "teamB": "Southern Miss",
+      "mutual": true
+    },
+    {
+      "teamA": "Ohio",
+      "teamB": "Miami (OH)",
+      "mutual": true
+    },
+    {
+      "teamA": "Toledo",
+      "teamB": "Bowling Green",
+      "mutual": true
+    },
+    {
+      "teamA": "Central Michigan",
+      "teamB": "Western Michigan",
+      "mutual": true
+    },
+    {
+      "teamA": "Nevada",
+      "teamB": "UNLV",
+      "mutual": true
+    },
+    {
+      "teamA": "Colorado State",
+      "teamB": "Wyoming",
+      "mutual": true
+    },
+    {
+      "teamA": "Boise State",
+      "teamB": "Air Force",
+      "mutual": true
+    },
+    {
+      "teamA": "Troy",
+      "teamB": "South Alabama",
+      "mutual": true
+    },
+    {
+      "teamA": "Louisiana-Lafayette",
+      "teamB": "Louisiana-Monroe",
+      "mutual": true
+    },
+    {
+      "teamA": "Georgia Southern",
+      "teamB": "Georgia State",
+      "mutual": true
+    },
+    {
+      "teamA": "Arkansas State",
+      "teamB": "Idaho",
+      "mutual": true
+    }
+  ]
+}
